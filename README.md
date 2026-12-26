@@ -42,7 +42,7 @@ At **PwC**, I worked as an Analyst Intern and tested IT controls for two **SAP S
 
 ---
 
-## 💻 Data Engineering Tech Stack
+## 💻 Tech Stack
 
 ### 🐍 Languages & Data Processing
 
@@ -52,7 +52,7 @@ At **PwC**, I worked as an Analyst Intern and tested IT controls for two **SAP S
 ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
 ![H3](https://img.shields.io/badge/H3%20Geospatial%20Indexing-0F766E)
 
-### ⚙️ Pipelines & Data Quality
+### ⚙️ Data Pipelines & Quality
 
 ![ETL](https://img.shields.io/badge/ETL%20Pipelines-2563EB)
 ![Pipeline Automation](https://img.shields.io/badge/Pipeline%20Automation-4338CA)
@@ -62,9 +62,25 @@ At **PwC**, I worked as an Analyst Intern and tested IT controls for two **SAP S
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?logo=sqlalchemy&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?logo=mysql&logoColor=white) 
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?logo=mongodb&logoColor=white) 
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?logo=mongodb&logoColor=white)
 ![Dimensional Modeling](https://img.shields.io/badge/Dimensional%20Modeling%20%7C%20Star%20Schema-475569)
+
+### 🧠 Machine Learning
+
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23)
+![TF-IDF](https://img.shields.io/badge/TF--IDF-4F46E5)
+![K-Means](https://img.shields.io/badge/K--Means-0F766E)
+![DBSCAN](https://img.shields.io/badge/DBSCAN-0369A1)
+![Isolation Forest](https://img.shields.io/badge/Isolation%20Forest-166534)
+![SHAP](https://img.shields.io/badge/SHAP-BE185D)
+
+### 📈 Time Series & Forecasting
+
+![ARIMA](https://img.shields.io/badge/ARIMA-2563EB)
+![Walk-Forward Backtesting](https://img.shields.io/badge/Walk--Forward%20Backtesting-4338CA)
+![Conformal Prediction](https://img.shields.io/badge/Conformal%20Prediction-047857)
 
 ### 📊 BI & Analytics
 
@@ -73,46 +89,13 @@ At **PwC**, I worked as an Analyst Intern and tested IT controls for two **SAP S
 ![DAX](https://img.shields.io/badge/DAX-B45309)
 ![Excel](https://img.shields.io/badge/Excel-217346)
 
-### 🛠️ Development Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
-
-
-## 🤖 Machine Learning Tech Stack
-
-### 🐍 Languages & Data Processing
-
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
-
-### 🧠 Machine Learning & Text Classification
-
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23)
-![TF-IDF](https://img.shields.io/badge/TF--IDF-4F46E5)
-
-### 📈 Time Series & Forecasting
-
-![ARIMA](https://img.shields.io/badge/ARIMA-2563EB)
-![Walk-Forward Backtesting](https://img.shields.io/badge/Walk--Forward%20Backtesting-4338CA)
-![Conformal Prediction](https://img.shields.io/badge/Conformal%20Prediction-047857)
-
-### 🔍 Clustering, Anomaly Detection & Explainability
-
-![K-Means](https://img.shields.io/badge/K--Means-0F766E)
-![DBSCAN](https://img.shields.io/badge/DBSCAN-0369A1)
-![Isolation Forest](https://img.shields.io/badge/Isolation%20Forest-166534)
-![SHAP](https://img.shields.io/badge/SHAP-BE185D)
-
-### 🚀 ML Applications & Development Tools
+### 🛠️ APIs & Development Tools
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
 
 ---
 
