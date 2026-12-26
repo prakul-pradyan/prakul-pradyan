@@ -80,6 +80,40 @@ At **PwC**, I worked as an Analyst Intern and tested IT controls for two **SAP S
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
 
 
+## 🤖 Machine Learning Tech Stack
+
+### 🐍 Languages & Data Processing
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
+
+### 🧠 Machine Learning & Text Classification
+
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23)
+![TF-IDF](https://img.shields.io/badge/TF--IDF-4F46E5)
+
+### 📈 Time Series & Forecasting
+
+![ARIMA](https://img.shields.io/badge/ARIMA-2563EB)
+![Walk-Forward Backtesting](https://img.shields.io/badge/Walk--Forward%20Backtesting-4338CA)
+![Conformal Prediction](https://img.shields.io/badge/Conformal%20Prediction-047857)
+
+### 🔍 Clustering, Anomaly Detection & Explainability
+
+![K-Means](https://img.shields.io/badge/K--Means-0F766E)
+![DBSCAN](https://img.shields.io/badge/DBSCAN-0369A1)
+![Isolation Forest](https://img.shields.io/badge/Isolation%20Forest-166534)
+![SHAP](https://img.shields.io/badge/SHAP-BE185D)
+
+### 🚀 ML Applications & Development Tools
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+
 ---
 
 
