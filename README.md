@@ -12,7 +12,7 @@ Hi, I’m **Prakul Pradyan**, a final-year Computer Science and Engineering stud
 
 At **EXSOLVIA**, I worked as a Data Analyst on a campus dining platform. I analyzed **25,000+ food orders** and automated pipelines that processed **5,000+ records daily**, reducing manual data preparation by **30%**. I also built dashboards that helped the operations team track demand, inventory, and vendor performance.
 
-At **PwC**, I worked as an Analyst Intern and tested IT controls for two **SAP S/4HANA** clients. I extracted and validated 12 months of user-access and system-change data, reviewed audit evidence for access and segregation-of-duties controls, and independently repeated control checks to identify unauthorized changes in production environments.
+At **PwC**, I worked as an Analyst Intern and tested IT controls for **SAP S/4HANA** clients. I extracted and validated 12 months of user-access and system-change data, reviewed audit evidence for access and segregation-of-duties controls, and independently repeated control checks to identify unauthorized changes in production environments.
 
 ### 📂 Featured Projects
 
