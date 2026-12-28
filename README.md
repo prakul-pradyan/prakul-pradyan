@@ -6,9 +6,9 @@
 
 # 👨‍💻 About Me
 
-**Data Engineering & Analytics | Python · SQL · PostgreSQL · Power BI**
+**Data Engineering & Analytics | Python · SQL · PostgreSQL · Power BI · ETL Pipelines**
 
-Hi, I’m **Prakul Pradyan**, a final-year Computer Science and Engineering student specializing in Data Science at **Manipal Institute of Technology, Bengaluru**. I build data pipelines, design analytical data models, and create dashboards that help teams understand how their operations are performing.
+Hi, I’m **Prakul Pradyan**, a final-year Computer Science and Engineering (Data Science) student at **Manipal Institute of Technology, Bengaluru**. I build data pipelines, design analytical data models, and create dashboards that help teams understand how their operations are performing.
 
 At **EXSOLVIA**, I worked as a Data Analyst on a campus dining platform. I analyzed **25,000+ food orders** and automated pipelines that processed **5,000+ records daily**, reducing manual data preparation by **30%**. I also built dashboards that helped the operations team track demand, inventory, and vendor performance.
 
